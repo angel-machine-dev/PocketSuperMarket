@@ -1,12 +1,5 @@
 # 🛒 PocketSuperMarket — Loyalty & e-Shop Mobile Web App
 
-[![Live Demo](https://shields.io)](https://github.io)
-
-![Status](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-
 **PocketSuperMarket** is an interactive, mobile-first web application (in Greek) designed to simulate a modern supermarket loyalty and e-shopping experience. Built with vanilla **HTML5, CSS3, and JavaScript**, it combines weekly offers, a live shopping cart, a digital rewards system, and persistent user data directly in the browser.
 
 👉 **[Try the Live App here](https://angel-machine-dev.github.io/PocketSuperMarket/)**
@@ -41,7 +34,7 @@ To run the project locally:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://angel-machine-dev.github.io/PocketSuperMarket/
    ```
 2. **Open the app:**
    Navigate to the project folder and open `index.html` in your browser (or launch it with **VS Code Live Server**).
@@ -61,4 +54,4 @@ This app is under active development, with new updates planned for future versio
 
 ## 👤 Author
 
-**Angel** — [GitHub Profile](https://github.com)
+**Angel** — [GitHub Profile](https://github.com/angel-machine-dev)

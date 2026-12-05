@@ -28,18 +28,6 @@
 
 ---
 
-## 🚀 Getting Started
-
-To run the project locally:
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://angel-machine-dev.github.io/PocketSuperMarket/
-   ```
-2. **Open the app:**
-   Navigate to the project folder and open `index.html` in your browser (or launch it with **VS Code Live Server**).
-
----
 
 ## 🗺️ Roadmap & Upcoming Updates
 

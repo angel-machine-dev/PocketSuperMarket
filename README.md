@@ -9,7 +9,7 @@
 
 **PocketSuperMarket** is an interactive, mobile-first web application (in Greek) designed to simulate a modern supermarket loyalty and e-shopping experience. Built with vanilla **HTML5, CSS3, and JavaScript**, it combines weekly offers, a live shopping cart, a digital rewards system, and persistent user data directly in the browser.
 
-👉 **[Try the Live App here](https://github.io)**
+👉 **[Try the Live App here](https://angel-machine-dev.github.io/PocketSuperMarket/)**
 
 > 🚧 **Note:** This project is actively maintained and evolving. New features, UI refinements, and functional updates are planned and will be rolled out regularly!
 
